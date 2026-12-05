@@ -6,11 +6,14 @@ This project explores the sales performance of a apparel & footwear company by c
 
 Apparel and footwear companies lose billions due to overproduction, with roughly 30% of clothing produced worldwide going unsold. This project uses SQL and Power BI to analyze historical sales data across regions, products, months, and retail channels to identify seasonal trends, regional product preferences, and differences between unit volume and revenue. The findings aim to inform better inventory planning, regional allocation, and retailer performance decisions.
 
-## Dashboard Preview
+## Dataset
 
-Add a screenshot of your dashboard to the repository, then link it here. For example, if the image is saved as `images/dashboard-preview.png`:
-
-![Preview of the retail sales dashboard](images/dashboard-preview.png)
+| Attribute | Detail |
+| Dataset (Synthetic) | https://www.kaggle.com/datasets/krishnavamsis/nike-sales |
+| Rows | 9360 |
+| Columns | 15 |
+| Total Sales | $11,619,146 |
+| Total Units Sold | 241,984 |
 
 ## Key Questions
 
