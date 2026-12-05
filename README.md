@@ -1,6 +1,6 @@
 # Retail Sales and Region Comparison Analysis
 
-A Power BI project exploring retail sales performance across regions.
+This project explores the sales performance of a retail company by comparing sales performance across regions, product categories, and sales channels through an end-to-end business analytics pipeline: raw CSV ingestion and data cleaning in SQL, structured SQL analysis (aggregations, KPI calculations such as average selling price, and time-series trend analysis), and an interactive multi-page Power BI dashboard built on DAX measures. The analysis seeks to deliver actionable insights to support inventory planning, regional strategy, and retailer performance decisions.
 
 ## Project Overview
 
