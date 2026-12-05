@@ -9,8 +9,9 @@ Apparel and footwear companies lose billions due to overproduction, with roughly
 ## Dataset
 
 | Attribute | Detail |
+| :--- | :--- |
 | Dataset (Synthetic) | https://www.kaggle.com/datasets/krishnavamsis/nike-sales |
-| Rows | 9360 |
+| Rows | 9,360 |
 | Columns | 15 |
 | Total Sales | $11,619,146 |
 | Total Units Sold | 241,984 |
