@@ -10,36 +10,37 @@ Apparel and footwear companies lose billions due to overproduction, with roughly
 
 | Attribute | Detail |
 | :--- | :--- |
-| Dataset (Synthetic) | https://www.kaggle.com/datasets/krishnavamsis/nike-sales |
+| Datasource (Synthetic) | https://www.kaggle.com/datasets/krishnavamsis/nike-sales |
 | Rows | 9,360 |
-| Columns | 15 |
+| Columns | 9 |
 | Total Sales | $11,619,146 |
 | Total Units Sold | 241,984 |
 
-## Key Questions
-
-- Which regions have the highest sales?
-- How do sales compare across regions?
-- What other trends does the dashboard highlight?
-
-## Tools and Skills
-
-- Power BI
-- Data cleaning and transformation
-- Data visualization
+**Note**: This project is only limited to the Year 2021 in terms of data due to there not being enough data for 2020.
 
 ## Key Insights
 
 Add a few findings from your dashboard here. Include only insights you can verify from your report.
 
+## Tools and Skills
+
+- SQL Server (Data cleaning, transformation & loading, stored procedures, derived columns)
+- Power BI (Data visualization, DAX)
+
 ## How to View
 
-Explain how someone can view the dashboard. If you include a `.pbix` file, mention that Power BI Desktop is needed to open it.
+The Power BI report is included as a `.pbix` file: `Nike_Sales_Dashboard.pbix`.
 
-## Data
+1. **Install Power BI Desktop.** It's free from the [Microsoft Store](https://www.microsoft.com/store/productId/9NTXR16HNW1T) or [Microsoft's download page](https://powerbi.microsoft.com/desktop/).
+2.  **Download the file.** Open `Nike_Sales_Dashboard.pbix` in this repository and click **Download raw file** (or clone the repo).
+3. **Open the file.** Double-click the `.pbix`, or open it from Power BI Desktop via **File > Open report**.
+4. **Explore.** Use the arrows on the top of the pages or the page tabs at the bottom to switch between report pages (e.g., *Sales Sorted By Region*, *Comparison Across Regions*). Slicers and filters are interactive.
 
-Describe the data source and any relevant limitations. Only share data you have permission to publish; remove confidential or identifying information.
+**Notes**
+- Power BI Desktop runs on **Windows only**. Mac users can use a Windows virtual machine or upload the file to the Power BI web service (app.powerbi.com), which requires a free work or school account.
+- The data is embedded in the file, so no database connection is needed to view the report.
 
-## Contact
+## About the Data
 
-Add a way for people to reach you, such as a LinkedIn profile link.
+The project uses a Nike sales dataset (Nike_Dataset.csv, 9,360 rows and 9 columns) loaded into a SQL table (nike_sales), where it was then transformed into 15 columns after deriving an additional 6 fields. Its main limitations are that some retailer and sales-method pairings were unrealistic (for example, online-only retailers showing in-store sales, which led to swapping Amazon for Dickies), so the data is most likely not fully real-world. Price per Unit is also assumed to be consumer-facing, and the derived product_gender field reflects the product's target gender, not necessarily the buyer's, so gender-based conclusions should be framed carefully.
+
