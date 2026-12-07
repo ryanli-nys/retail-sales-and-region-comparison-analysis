@@ -15,12 +15,13 @@ Apparel and footwear companies lose billions due to overproduction, with roughly
 | Columns | 9 |
 | Total Sales | $11,619,146 |
 | Total Units Sold | 241,984 |
+| Coverage | Retailers, Sales Methods, Product Categories |
 
 **Note**: This project is only limited to the Year 2021 in terms of data due to there not being enough data for 2020.
 
 ## Key Insights
 
-Add a few findings from your dashboard here. Include only insights you can verify from your report.
+The Northeast outsold the Southeast by about $377K (+18%), driven by volume (+23% units) rather than price (ASP only 5% lower), as it dominates physical channels (in-store and outlet) while the Southeast leans heavily on online sales. The regions also follow opposite seasonal patterns, with the Northeast peaking in December and the Southeast in September, which creates room for well-timed promotions and inventory planning. Foot Locker accounts for over a third of sales in both regions, so diversifying across other retailers would reduce the risk of losing the account.
 
 ## Tools and Skills
 
